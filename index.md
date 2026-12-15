@@ -1,6 +1,6 @@
 # HTML to JSON - by KTS 개인정보 처리방침 / Privacy Policy
 
-**시행일 / Effective date:** [배포일 입력 / enter release date]
+**시행일 / Effective date:** [2026-12-15 / enter release date]
 **문의 / Contact:** kotes@nate.com
 
 ---
